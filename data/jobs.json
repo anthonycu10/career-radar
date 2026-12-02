@@ -1,23 +1,29 @@
 {
-  "checked_at": "2026-12-02T20:36:00+00:00",
-  "ranking_version": "heuristic-1.0",
-  "scope": "Bay Area and U.S.-remote analytics; not exhaustive",
+  "checked_at": "2026-12-02T21:24:00.747402+00:00",
   "sources": {
     "Jobright GitHub": {
-      "status": "pending",
-      "message": "Daily workflow has not run yet"
+      "status": "ok",
+      "count": 12
     },
     "a16z Portfolio": {
-      "status": "pending",
-      "message": "Daily workflow has not run yet"
+      "status": "partial",
+      "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
+      "count": 1
     },
     "Greenhouse Google": {
       "status": "unavailable",
-      "message": "Serper API key not yet configured"
+      "message": "400 Client Error: Bad Request for url: https://google.serper.dev/search",
+      "count": 0
     },
-    "Greenhouse verified": {
-      "status": "ok",
-      "count": 5
+    "LinkedIn": {
+      "status": "error",
+      "message": "400 Client Error: Bad Request for url: https://google.serper.dev/search",
+      "count": 0
+    },
+    "Built In": {
+      "status": "error",
+      "message": "400 Client Error: Bad Request for url: https://google.serper.dev/search",
+      "count": 0
     }
   },
   "jobs": [
@@ -82,6 +88,33 @@
       "confidence": "Limited details"
     },
     {
+      "id": "7be0a6c1752de873",
+      "company": "Together AI",
+      "title": "GTM Data Analytics Engineer",
+      "url": "https://jobright.ai/jobs/info/6b0cca5035efce80a22a4d86",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-11-29T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 69,
+      "skills": [
+        "GTM"
+      ],
+      "reasons": [
+        "Analytics engineering target",
+        "Bay Area location",
+        "Sales Ops / GTM partnership"
+      ],
+      "gaps": [
+        "Engineering tooling needs verification",
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "39b40986861d0c80",
       "company": "Planet",
       "title": "Data Analyst - Cloud Financial Operations",
@@ -112,6 +145,32 @@
       ],
       "years_required": 4,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "de5dd1cf04b026d8",
+      "company": "Intercom",
+      "title": "GTM Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 56,
+      "skills": [
+        "GTM"
+      ],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location",
+        "Sales Ops / GTM partnership"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {
@@ -148,6 +207,190 @@
       "confidence": "Limited details"
     },
     {
+      "id": "a362849b4d2c19d4",
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (Multimedia) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "d6289dcd286db77c",
+      "company": "Venmo",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6b0f4d44adb1c9c7ace6c195",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "ac509a4f170d0be9",
+      "company": "PayPal",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6b0f59fc1878ab7c820351a7",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "f6426ce558f15702",
+      "company": "PayPal",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6aea7ccc897466e69e31f4fe",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "38e242f11d1ba2e7",
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
+      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "ba4cdfcd3d4c93fd",
+      "company": "The Voleon Group",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6a2703fa7d827633afff8006",
+      "location": "Berkeley, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-01T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "2a5b8d868aca1a4c",
+      "company": "TikTok",
+      "title": "Data Scientist- Tiktok Ads",
+      "url": "https://jobright.ai/jobs/info/67b96295857a6871a9c387c9",
+      "location": "San Jose",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-11-27T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "16eb3c3e38843b4d",
+      "company": "TikTok",
+      "title": "Data Scientist - TikTok Ads",
+      "url": "https://jobright.ai/jobs/info/67bc15eca7ad12fb47eae32a",
+      "location": "San Jose",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-11-27T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "815ff61819db286d",
       "company": "Pave",
       "title": "Analytics Engineer",
@@ -175,6 +418,74 @@
       "years_required": 4,
       "stretch": true,
       "confidence": "Limited details"
+    },
+    {
+      "id": "510e5ef2892e9294",
+      "company": "Control Risks",
+      "title": "Intelligence Analyst",
+      "url": "https://jobright.ai/jobs/info/6ae0f1fb1f9d9308370a5f61",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-11-26T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "a75a4a2d96e30079",
+      "company": "Axtria - Ingenious Insights",
+      "title": "Campus 2027: Decision Intelligence (DI) Analyst",
+      "url": "https://jobright.ai/jobs/info/6acf74da2cc4e9d17e90873a",
+      "location": "Berkeley Heights, NJ, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-11-26T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "027831c5567a62ce",
+      "company": "Atoms",
+      "title": "Transport - Strategy & Operations - San Francisco",
+      "url": "https://jobs.a16z.com/jobs/atoms-co",
+      "location": "Atoms Transport - Strategy & Operations - San Francisco San Francisco, CA · Posted 3 hours ago Growth · 1,000–5,000 employees Apply Interested",
+      "source": "a16z Portfolio",
+      "description": "",
+      "posted_at": null,
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
     }
-  ]
+  ],
+  "ranking_version": "heuristic-1.0",
+  "scope": "Bay Area and U.S.-remote analytics; not exhaustive"
 }

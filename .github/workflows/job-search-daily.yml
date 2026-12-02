@@ -18,6 +18,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - name: Validate collector syntax and run unit tests
+        run: |
+          python -m py_compile scripts/collect.py
+          python -m unittest discover -s scripts -p 'test_*.py'
       - name: Refresh job listings and fit scores
         env:
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}

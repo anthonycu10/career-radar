@@ -1,0 +1,32 @@
+name: Daily career radar refresh
+on:
+  schedule:
+    - cron: '19 15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: career-radar-update
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Refresh job listings and fit scores
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+        run: python scripts/collect.py
+      - name: Commit refreshed public job data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/jobs.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: refresh career radar listings'
+          git push

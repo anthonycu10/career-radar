@@ -11,9 +11,8 @@ jobs:
       - name: Extract project
         run: |
           test ! -f index.html
-          unzip -o career-radar-standalone.zip
+          unzip -o career-radar-standalone.zip -x '.github/workflows/*'
           test -f index.html
-          test -f .github/workflows/pages.yml
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -23,6 +22,6 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md index.html styles.css app.js requirements.txt data/jobs.json scripts/collect.py scripts/test_collect.py .github/workflows/pages.yml .github/workflows/job-search-daily.yml
+          git add README.md index.html styles.css app.js requirements.txt data/jobs.json scripts/collect.py scripts/test_collect.py
           git commit -m 'Install standalone Career Radar'
           git push

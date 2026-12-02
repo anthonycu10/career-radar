@@ -1,0 +1,180 @@
+{
+  "checked_at": "2026-12-02T20:36:00+00:00",
+  "ranking_version": "heuristic-1.0",
+  "scope": "Bay Area and U.S.-remote analytics; not exhaustive",
+  "sources": {
+    "Jobright GitHub": {
+      "status": "pending",
+      "message": "Daily workflow has not run yet"
+    },
+    "a16z Portfolio": {
+      "status": "pending",
+      "message": "Daily workflow has not run yet"
+    },
+    "Greenhouse Google": {
+      "status": "unavailable",
+      "message": "Serper API key not yet configured"
+    },
+    "Greenhouse verified": {
+      "status": "ok",
+      "count": 5
+    }
+  },
+  "jobs": [
+    {
+      "id": "51207318ae62d462",
+      "company": "Together AI",
+      "title": "GTM Data Analytics Engineer",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5309022007",
+      "location": "San Francisco",
+      "source": "Greenhouse verified",
+      "description": "SQL dashboards dbt Python GTM Finance Product; 1-3 years of experience. Snowflake and Hex or Metabase helpful.",
+      "posted_at": null,
+      "first_seen": "2026-12-02T20:36:00+00:00",
+      "score": 97,
+      "skills": [
+        "SQL",
+        "Python",
+        "dbt",
+        "Dashboards",
+        "Finance",
+        "GTM",
+        "Cloud"
+      ],
+      "reasons": [
+        "Analytics engineering target",
+        "Bay Area location",
+        "SQL at transaction scale",
+        "Python workflow automation",
+        "dbt portfolio project"
+      ],
+      "gaps": [
+        "Verify unestablished platform/tool requirements"
+      ],
+      "years_required": 1,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "d37c691d533cfe29",
+      "company": "Emendata",
+      "title": "Data Analyst",
+      "url": "https://job-boards.greenhouse.io/emendata/jobs/4164352003",
+      "location": "San Francisco",
+      "source": "Greenhouse verified",
+      "description": "End-to-end analytical projects, cleaning linking structuring data, Python SQL R statistics. Open to new graduates.",
+      "posted_at": null,
+      "first_seen": "2026-12-02T20:36:00+00:00",
+      "score": 83,
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "reasons": [
+        "Direct analyst-role match",
+        "Bay Area location",
+        "SQL at transaction scale",
+        "Python workflow automation"
+      ],
+      "gaps": [],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "39b40986861d0c80",
+      "company": "Planet",
+      "title": "Data Analyst - Cloud Financial Operations",
+      "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8255987",
+      "location": "San Francisco",
+      "source": "Greenhouse verified",
+      "description": "SQL Python dbt Git data pipelines self-service dashboards financial analysis cloud spending. Requires 4+ years of relevant experience.",
+      "posted_at": null,
+      "first_seen": "2026-12-02T20:36:00+00:00",
+      "score": 62,
+      "skills": [
+        "SQL",
+        "Python",
+        "dbt",
+        "Dashboards",
+        "Automation",
+        "Finance"
+      ],
+      "reasons": [
+        "Direct analyst-role match",
+        "Bay Area location",
+        "SQL at transaction scale",
+        "Python workflow automation",
+        "dbt portfolio project"
+      ],
+      "gaps": [
+        "4+ years requested; experience gap"
+      ],
+      "years_required": 4,
+      "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "9d24a640de293c6f",
+      "company": "Highnote",
+      "title": "Data Analyst",
+      "url": "https://job-boards.greenhouse.io/highnote/jobs/8208218003",
+      "location": "San Francisco",
+      "source": "Greenhouse verified",
+      "description": "5+ years in data analysis reporting in payments. Expert SQL, reconciliation, dashboards, Python, finance and automation.",
+      "posted_at": null,
+      "first_seen": "2026-12-02T20:36:00+00:00",
+      "score": 52,
+      "skills": [
+        "SQL",
+        "Python",
+        "Dashboards",
+        "Automation",
+        "Finance",
+        "Data quality"
+      ],
+      "reasons": [
+        "Direct analyst-role match",
+        "Bay Area location",
+        "SQL at transaction scale",
+        "Python workflow automation",
+        "Operational dashboards"
+      ],
+      "gaps": [
+        "5+ years requested; about 1.5 years full-time experience"
+      ],
+      "years_required": 5,
+      "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "815ff61819db286d",
+      "company": "Pave",
+      "title": "Analytics Engineer",
+      "url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4717124005",
+      "location": "San Francisco",
+      "source": "Greenhouse verified",
+      "description": "4+ years of data analytics engineering, dbt, Airflow, data modeling and quality monitoring.",
+      "posted_at": null,
+      "first_seen": "2026-12-02T20:36:00+00:00",
+      "score": 50,
+      "skills": [
+        "dbt",
+        "Data modeling"
+      ],
+      "reasons": [
+        "Analytics engineering target",
+        "Bay Area location",
+        "dbt portfolio project",
+        "Dimensional data modeling"
+      ],
+      "gaps": [
+        "4+ years requested; experience gap",
+        "Verify unestablished platform/tool requirements"
+      ],
+      "years_required": 4,
+      "stretch": true,
+      "confidence": "Limited details"
+    }
+  ]
+}

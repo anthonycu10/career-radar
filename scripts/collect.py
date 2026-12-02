@@ -244,7 +244,38 @@ def indexed_board(label, domain, path_prefix, queries):
             title=re.split(r'\s+\|\s+|\s+-\s+Built In',raw)[0]
             company='Unknown employer'
             if label=='LinkedIn':
-                match=re.match(r'(.+?)\s+hiring\s+(.+?)(?:\s+in\s+.+)?
+                match=re.fullmatch(r'(.+?)\s+hiring\s+(.+?)(?:\s+in\s+.+)?',title,re.I)
+                if match:company,title=match.groups()
+                elif ' at ' in title:title,company=title.rsplit(' at ',1)
+            elif ' - ' in title:title,company=title.rsplit(' - ',1)
+            elif ' at ' in title:title,company=title.rsplit(' at ',1)
+            location_match=BAY.search(raw+' '+snippet)
+            if not location_match:continue
+            loc=location_match.group(0)+' (indexed; verify)'
+            link=urlunparse((p.scheme,p.netloc,p.path,'','',''))
+            j=make_job(company,title,link,loc,label,description=snippet)
+            if j and relevant(j):rows.append(j)
+        time.sleep(.2)
+    return rows
+
+
+def linkedin():
+    return indexed_board('LinkedIn','linkedin.com','/jobs/view/',[
+        'site:linkedin.com/jobs/view/ ("data analyst" OR "product analyst") ("San Francisco" OR "Bay Area")',
+        'site:linkedin.com/jobs/view/ ("analytics engineer" OR "business intelligence analyst") ("San Francisco" OR "Bay Area")',
+        'site:linkedin.com/jobs/view/ ("data engineer" OR "operations analyst") ("San Francisco" OR "Bay Area")'
+    ])
+
+
+def builtinsf():
+    return indexed_board('Built In','builtinsf.com','/job/',[
+        'site:builtinsf.com/job/ ("data analyst" OR "product analyst") ("San Francisco" OR "Bay Area")',
+        'site:builtinsf.com/job/ ("analytics engineer" OR "business intelligence") ("San Francisco" OR "Bay Area")',
+        'site:builtinsf.com/job/ ("data engineer" OR "operations analyst") ("San Francisco" OR "Bay Area")'
+    ])
+
+
+def initial():
     """Source pages manually inspected on 2026-12-02. Only used if feed has never run."""
     raw=[
       ('Together AI','GTM Data Analytics Engineer','https://job-boards.greenhouse.io/togetherai/jobs/5309022007','San Francisco','SQL dashboards dbt Python GTM Finance Product; 1-3 years of experience. Snowflake and Hex or Metabase helpful.','2026-12-02'),

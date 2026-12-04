@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-02T21:24:00.747402+00:00",
+  "checked_at": "2026-12-04T08:45:17.005068+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 12
+      "count": 14
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 1
+      "count": 0
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -207,10 +207,125 @@
       "confidence": "Limited details"
     },
     {
+      "id": "f33747ec4e40cf8e",
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen": "2026-12-04T08:45:17.005068+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "fed56bd647dfbcc6",
+      "company": "AppLovin",
+      "title": "Data Scientist – Analytics",
+      "url": "https://jobright.ai/jobs/info/6aa09a8a5b2d5633ef3bf9c9",
+      "location": "Palo Alto, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen": "2026-12-04T08:45:17.005068+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "38e242f11d1ba2e7",
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
+      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "a362849b4d2c19d4",
       "company": "TikTok",
       "title": "Data Scientist Graduate (Multimedia) - 2027 Start",
       "url": "https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "ba4cdfcd3d4c93fd",
+      "company": "The Voleon Group",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6a2703fa7d827633afff8006",
+      "location": "Berkeley, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "f6426ce558f15702",
+      "company": "PayPal",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6aea7ccc897466e69e31f4fe",
       "location": "San Jose, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
@@ -258,75 +373,6 @@
       "title": "Data Scientist",
       "url": "https://jobright.ai/jobs/info/6b0f59fc1878ab7c820351a7",
       "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-01T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "f6426ce558f15702",
-      "company": "PayPal",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6aea7ccc897466e69e31f4fe",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-01T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "38e242f11d1ba2e7",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
-      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-01T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "ba4cdfcd3d4c93fd",
-      "company": "The Voleon Group",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6a2703fa7d827633afff8006",
-      "location": "Berkeley, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
       "posted_at": "2026-12-01T00:00:00+00:00",
@@ -420,15 +466,15 @@
       "confidence": "Limited details"
     },
     {
-      "id": "510e5ef2892e9294",
-      "company": "Control Risks",
-      "title": "Intelligence Analyst",
-      "url": "https://jobright.ai/jobs/info/6ae0f1fb1f9d9308370a5f61",
-      "location": "San Francisco, CA, United States",
+      "id": "7f3bdc91a84b37b2",
+      "company": "ZS",
+      "title": "Decision Analytics Associate",
+      "url": "https://jobright.ai/jobs/info/6af4966bcbd2ee75d155b07f",
+      "location": "South San Francisco, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-11-26T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen": "2026-12-04T08:45:17.005068+00:00",
       "score": 42,
       "skills": [],
       "reasons": [
@@ -442,15 +488,15 @@
       "confidence": "Limited details"
     },
     {
-      "id": "a75a4a2d96e30079",
-      "company": "Axtria - Ingenious Insights",
-      "title": "Campus 2027: Decision Intelligence (DI) Analyst",
-      "url": "https://jobright.ai/jobs/info/6acf74da2cc4e9d17e90873a",
-      "location": "Berkeley Heights, NJ, United States",
+      "id": "f4518836b6ad3ed0",
+      "company": "UCSF Health",
+      "title": "Decision Support Analyst",
+      "url": "https://jobright.ai/jobs/info/6b03903a6300701fae1ae028",
+      "location": "San Francisco, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-11-26T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen": "2026-12-04T08:45:17.005068+00:00",
       "score": 42,
       "skills": [],
       "reasons": [

@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-04T08:45:17.005068+00:00",
+  "checked_at": "2026-12-04T22:33:53.079624+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 14
+      "count": 12
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 0
+      "count": 2
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -391,52 +391,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "2a5b8d868aca1a4c",
-      "company": "TikTok",
-      "title": "Data Scientist- Tiktok Ads",
-      "url": "https://jobright.ai/jobs/info/67b96295857a6871a9c387c9",
-      "location": "San Jose",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-11-27T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "16eb3c3e38843b4d",
-      "company": "TikTok",
-      "title": "Data Scientist - TikTok Ads",
-      "url": "https://jobright.ai/jobs/info/67bc15eca7ad12fb47eae32a",
-      "location": "San Jose",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-11-27T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "815ff61819db286d",
       "company": "Pave",
       "title": "Analytics Engineer",
@@ -463,6 +417,50 @@
       ],
       "years_required": 4,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "4954d03727921f3b",
+      "company": "OpenAI",
+      "title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
+      "url": "https://jobs.a16z.com/jobs/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18--strategic-intelligence-analyst-model-behavior-and-alignment",
+      "location": "OpenAI Strategic Intelligence Analyst, Model Behavior and Alignment $288K – $320K • Offers Equity · San Francisco, California, United States, New York City, New York, New York, United States… · Posted 3 hours ago Enterprise, Infra · Series D · 1,000–5,000 employees Apply Interested",
+      "source": "a16z Portfolio",
+      "description": "",
+      "posted_at": null,
+      "first_seen": "2026-12-04T22:33:53.079624+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "1dd6402cdb3c46e7",
+      "company": "OpenAI",
+      "title": "Strategic Intelligence Analyst, Weapons and Violent Activities",
+      "url": "https://jobs.a16z.com/jobs/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b--strategic-intelligence-analyst-weapons-and-violent-activities",
+      "location": "OpenAI Strategic Intelligence Analyst, Weapons and Violent Activities $198K – $320K • Offers Equity · San Francisco, California, United States, New York City, New York, New York, United States… · Posted 3 hours ago Enterprise, Infra · Series D · 1,000–5,000 employees Apply Interested",
+      "source": "a16z Portfolio",
+      "description": "",
+      "posted_at": null,
+      "first_seen": "2026-12-04T22:33:53.079624+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {

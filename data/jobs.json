@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-04T22:33:53.079624+00:00",
+  "checked_at": "2026-12-05T22:21:08.023231+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 12
+      "count": 14
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 2
+      "count": 0
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -417,6 +417,50 @@
       ],
       "years_required": 4,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "7af4c4fb944a4662",
+      "company": "JLL",
+      "title": "Research Analyst",
+      "url": "https://jobright.ai/jobs/info/6aed78df465e3d23713863df",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen": "2026-12-05T22:21:08.023231+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "a6ce554c628b2b1e",
+      "company": "UCSF Health",
+      "title": "Decision Support Analyst",
+      "url": "https://jobright.ai/jobs/info/6b134e561d0a5ca530b42f3f",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen": "2026-12-05T22:21:08.023231+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {

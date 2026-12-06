@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-05T22:21:08.023231+00:00",
+  "checked_at": "2026-12-06T22:23:41.217005+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 14
+      "count": 15
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -83,33 +83,6 @@
         "Python workflow automation"
       ],
       "gaps": [],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "7be0a6c1752de873",
-      "company": "Together AI",
-      "title": "GTM Data Analytics Engineer",
-      "url": "https://jobright.ai/jobs/info/6b0cca5035efce80a22a4d86",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-11-29T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 69,
-      "skills": [
-        "GTM"
-      ],
-      "reasons": [
-        "Analytics engineering target",
-        "Bay Area location",
-        "Sales Ops / GTM partnership"
-      ],
-      "gaps": [
-        "Engineering tooling needs verification",
-        "Job description not yet verified"
-      ],
       "years_required": null,
       "stretch": false,
       "confidence": "Limited details"
@@ -417,6 +390,50 @@
       ],
       "years_required": 4,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "011b33aa57c5482a",
+      "company": "Cushman & Wakefield",
+      "title": "Research Analyst",
+      "url": "https://jobright.ai/jobs/info/6b00e525df73191d2e6af6f0",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen": "2026-12-06T22:23:41.217005+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "1d6a5f244b808419",
+      "company": "Cushman & Wakefield",
+      "title": "Research Analyst",
+      "url": "https://jobright.ai/jobs/info/6b00c9a00f536e0ba727739a",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen": "2026-12-06T22:23:41.217005+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {

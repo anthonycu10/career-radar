@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-08T04:27:35.068483+00:00",
+  "checked_at": "2026-12-09T01:20:37.174175+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 16
+      "count": 14
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 1
+      "count": 0
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -318,52 +318,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "d6289dcd286db77c",
-      "company": "Venmo",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6b0f4d44adb1c9c7ace6c195",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-01T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "ac509a4f170d0be9",
-      "company": "PayPal",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6b0f59fc1878ab7c820351a7",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-01T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "815ff61819db286d",
       "company": "Pave",
       "title": "Analytics Engineer",
@@ -442,10 +396,10 @@
       "confidence": "Limited details"
     },
     {
-      "id": "1d6a5f244b808419",
+      "id": "011b33aa57c5482a",
       "company": "Cushman & Wakefield",
       "title": "Research Analyst",
-      "url": "https://jobright.ai/jobs/info/6b00c9a00f536e0ba727739a",
+      "url": "https://jobright.ai/jobs/info/6b00e525df73191d2e6af6f0",
       "location": "San Francisco, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
@@ -464,10 +418,10 @@
       "confidence": "Limited details"
     },
     {
-      "id": "011b33aa57c5482a",
+      "id": "1d6a5f244b808419",
       "company": "Cushman & Wakefield",
       "title": "Research Analyst",
-      "url": "https://jobright.ai/jobs/info/6b00e525df73191d2e6af6f0",
+      "url": "https://jobright.ai/jobs/info/6b00c9a00f536e0ba727739a",
       "location": "San Francisco, CA, United States",
       "source": "Jobright GitHub",
       "description": "",

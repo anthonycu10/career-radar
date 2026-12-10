@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-09T01:20:37.174175+00:00",
+  "checked_at": "2026-12-10T05:45:43.255593+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 14
+      "count": 11
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -88,6 +88,29 @@
       "confidence": "Limited details"
     },
     {
+      "id": "e6541e6fbda06195",
+      "company": "Williams-Sonoma, Inc.",
+      "title": "Analyst, Marketing Business Intelligence",
+      "url": "https://jobright.ai/jobs/info/6adfa85ec5c64fa3d9cbe178",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "first_seen": "2026-12-10T05:45:43.255593+00:00",
+      "score": 62,
+      "skills": [],
+      "reasons": [
+        "BI and reporting alignment",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "39b40986861d0c80",
       "company": "Planet",
       "title": "Data Analyst - Cloud Financial Operations",
@@ -118,32 +141,6 @@
       ],
       "years_required": 4,
       "stretch": true,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "de5dd1cf04b026d8",
-      "company": "Intercom",
-      "title": "GTM Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-02T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 56,
-      "skills": [
-        "GTM"
-      ],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location",
-        "Sales Ops / GTM partnership"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
       "confidence": "Limited details"
     },
     {
@@ -180,15 +177,15 @@
       "confidence": "Limited details"
     },
     {
-      "id": "f33747ec4e40cf8e",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
-      "location": "San Jose, CA, United States",
+      "id": "232068f8965427e2",
+      "company": "Quantifind",
+      "title": "Associate Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6b1a1a1447779124769ad7b2",
+      "location": "Palo Alto, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-04T08:45:17.005068+00:00",
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "first_seen": "2026-12-10T05:45:43.255593+00:00",
       "score": 51,
       "skills": [],
       "reasons": [
@@ -203,11 +200,11 @@
       "confidence": "Limited details"
     },
     {
-      "id": "fed56bd647dfbcc6",
-      "company": "AppLovin",
-      "title": "Data Scientist – Analytics",
-      "url": "https://jobright.ai/jobs/info/6aa09a8a5b2d5633ef3bf9c9",
-      "location": "Palo Alto, CA, United States",
+      "id": "f33747ec4e40cf8e",
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
+      "location": "San Jose, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
       "posted_at": "2026-12-03T00:00:00+00:00",
@@ -257,52 +254,6 @@
       "source": "Jobright GitHub",
       "description": "",
       "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "ba4cdfcd3d4c93fd",
-      "company": "The Voleon Group",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6a2703fa7d827633afff8006",
-      "location": "Berkeley, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "f6426ce558f15702",
-      "company": "PayPal",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6aea7ccc897466e69e31f4fe",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen": "2026-12-02T21:24:00.747402+00:00",
       "score": 51,
       "skills": [],
@@ -536,28 +487,6 @@
       "source": "Jobright GitHub",
       "description": "",
       "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-04T08:45:17.005068+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "f4518836b6ad3ed0",
-      "company": "UCSF Health",
-      "title": "Decision Support Analyst",
-      "url": "https://jobright.ai/jobs/info/6b03903a6300701fae1ae028",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen": "2026-12-04T08:45:17.005068+00:00",
       "score": 42,
       "skills": [],

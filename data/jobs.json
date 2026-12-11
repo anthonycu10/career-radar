@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-10T05:45:43.255593+00:00",
+  "checked_at": "2026-12-11T07:39:38.719697+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 11
+      "count": 9
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -144,6 +144,58 @@
       "confidence": "Limited details"
     },
     {
+      "id": "de5dd1cf04b026d8",
+      "company": "Intercom",
+      "title": "GTM Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "first_seen": "2026-12-11T07:39:38.719697+00:00",
+      "score": 56,
+      "skills": [
+        "GTM"
+      ],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location",
+        "Sales Ops / GTM partnership"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "56e4fc63a4182716",
+      "company": "Venmo",
+      "title": "Data Scientist - Payments Risk Management & Data analytics",
+      "url": "https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "first_seen": "2026-12-11T07:39:38.719697+00:00",
+      "score": 56,
+      "skills": [
+        "Finance"
+      ],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location",
+        "Finance analytics and reconciliation"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "9d24a640de293c6f",
       "company": "Highnote",
       "title": "Data Analyst",
@@ -186,75 +238,6 @@
       "description": "",
       "posted_at": "2026-12-09T00:00:00+00:00",
       "first_seen": "2026-12-10T05:45:43.255593+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "f33747ec4e40cf8e",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-04T08:45:17.005068+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "38e242f11d1ba2e7",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
-      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "a362849b4d2c19d4",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (Multimedia) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-02T21:24:00.747402+00:00",
       "score": 51,
       "skills": [],
       "reasons": [
@@ -466,28 +449,6 @@
       "description": "",
       "posted_at": null,
       "first_seen": "2026-12-04T22:33:53.079624+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "7f3bdc91a84b37b2",
-      "company": "ZS",
-      "title": "Decision Analytics Associate",
-      "url": "https://jobright.ai/jobs/info/6af4966bcbd2ee75d155b07f",
-      "location": "South San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-03T00:00:00+00:00",
-      "first_seen": "2026-12-04T08:45:17.005068+00:00",
       "score": 42,
       "skills": [],
       "reasons": [

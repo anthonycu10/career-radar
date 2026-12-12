@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-11T07:39:38.719697+00:00",
+  "checked_at": "2026-12-12T07:44:55.715712+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 9
+      "count": 6
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -88,29 +88,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "e6541e6fbda06195",
-      "company": "Williams-Sonoma, Inc.",
-      "title": "Analyst, Marketing Business Intelligence",
-      "url": "https://jobright.ai/jobs/info/6adfa85ec5c64fa3d9cbe178",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-09T00:00:00+00:00",
-      "first_seen": "2026-12-10T05:45:43.255593+00:00",
-      "score": 62,
-      "skills": [],
-      "reasons": [
-        "BI and reporting alignment",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "39b40986861d0c80",
       "company": "Planet",
       "title": "Data Analyst - Cloud Financial Operations",
@@ -144,6 +121,32 @@
       "confidence": "Limited details"
     },
     {
+      "id": "56e4fc63a4182716",
+      "company": "Venmo",
+      "title": "Data Scientist - Payments Risk Management & Data analytics",
+      "url": "https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen": "2026-12-11T07:39:38.719697+00:00",
+      "score": 56,
+      "skills": [
+        "Finance"
+      ],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location",
+        "Finance analytics and reconciliation"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "de5dd1cf04b026d8",
       "company": "Intercom",
       "title": "GTM Data Scientist",
@@ -161,32 +164,6 @@
         "Statistics and research background",
         "Bay Area location",
         "Sales Ops / GTM partnership"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "56e4fc63a4182716",
-      "company": "Venmo",
-      "title": "Data Scientist - Payments Risk Management & Data analytics",
-      "url": "https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-10T00:00:00+00:00",
-      "first_seen": "2026-12-11T07:39:38.719697+00:00",
-      "score": 56,
-      "skills": [
-        "Finance"
-      ],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location",
-        "Finance analytics and reconciliation"
       ],
       "gaps": [
         "Job description not yet verified"
@@ -330,28 +307,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "011b33aa57c5482a",
-      "company": "Cushman & Wakefield",
-      "title": "Research Analyst",
-      "url": "https://jobright.ai/jobs/info/6b00e525df73191d2e6af6f0",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-06T00:00:00+00:00",
-      "first_seen": "2026-12-06T22:23:41.217005+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "1d6a5f244b808419",
       "company": "Cushman & Wakefield",
       "title": "Research Analyst",
@@ -374,37 +329,15 @@
       "confidence": "Limited details"
     },
     {
-      "id": "7af4c4fb944a4662",
-      "company": "JLL",
+      "id": "011b33aa57c5482a",
+      "company": "Cushman & Wakefield",
       "title": "Research Analyst",
-      "url": "https://jobright.ai/jobs/info/6aed78df465e3d23713863df",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-04T00:00:00+00:00",
-      "first_seen": "2026-12-05T22:21:08.023231+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "a6ce554c628b2b1e",
-      "company": "UCSF Health",
-      "title": "Decision Support Analyst",
-      "url": "https://jobright.ai/jobs/info/6b134e561d0a5ca530b42f3f",
+      "url": "https://jobright.ai/jobs/info/6b00e525df73191d2e6af6f0",
       "location": "San Francisco, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-12-04T00:00:00+00:00",
-      "first_seen": "2026-12-05T22:21:08.023231+00:00",
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen": "2026-12-06T22:23:41.217005+00:00",
       "score": 42,
       "skills": [],
       "reasons": [

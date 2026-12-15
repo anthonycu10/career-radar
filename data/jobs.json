@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T05:42:55.519949+00:00",
+  "checked_at": "2026-12-15T12:03:17.867747+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
@@ -206,6 +206,52 @@
       "confidence": "Limited details"
     },
     {
+      "id": "ac509a4f170d0be9",
+      "company": "PayPal",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6b0f59fc1878ab7c820351a7",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "first_seen": "2026-12-15T12:03:17.867747+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "f6426ce558f15702",
+      "company": "PayPal",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6aea7ccc897466e69e31f4fe",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-14T00:00:00+00:00",
+      "first_seen": "2026-12-15T12:03:17.867747+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "232068f8965427e2",
       "company": "Quantifind",
       "title": "Associate Data Scientist",
@@ -282,50 +328,6 @@
       ],
       "years_required": null,
       "stretch": true,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "510e5ef2892e9294",
-      "company": "Control Risks",
-      "title": "Intelligence Analyst",
-      "url": "https://jobright.ai/jobs/info/6ae0f1fb1f9d9308370a5f61",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-07T00:00:00+00:00",
-      "first_seen": "2026-12-08T04:27:35.068483+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "011b33aa57c5482a",
-      "company": "Cushman & Wakefield",
-      "title": "Research Analyst",
-      "url": "https://jobright.ai/jobs/info/6b00e525df73191d2e6af6f0",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-12T00:00:00+00:00",
-      "first_seen": "2026-12-06T22:23:41.217005+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
       "confidence": "Limited details"
     },
     {

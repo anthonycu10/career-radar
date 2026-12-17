@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-16T22:39:20.723920+00:00",
+  "checked_at": "2026-12-17T19:46:28.670457+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 4
+      "count": 8
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 0
+      "count": 1
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -88,6 +88,29 @@
       "confidence": "Limited details"
     },
     {
+      "id": "b33782acf2cd88ce",
+      "company": "UCSF Health",
+      "title": "Research Data Analyst",
+      "url": "https://jobright.ai/jobs/info/6b2419fc4f423626a864c651",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-17T19:46:28.670457+00:00",
+      "score": 66,
+      "skills": [],
+      "reasons": [
+        "Direct analyst-role match",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "39b40986861d0c80",
       "company": "Planet",
       "title": "Data Analyst - Cloud Financial Operations",
@@ -147,32 +170,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "de5dd1cf04b026d8",
-      "company": "Intercom",
-      "title": "GTM Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-10T00:00:00+00:00",
-      "first_seen": "2026-12-11T07:39:38.719697+00:00",
-      "score": 56,
-      "skills": [
-        "GTM"
-      ],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location",
-        "Sales Ops / GTM partnership"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "9d24a640de293c6f",
       "company": "Highnote",
       "title": "Data Analyst",
@@ -203,6 +200,52 @@
       ],
       "years_required": 5,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "ba4cdfcd3d4c93fd",
+      "company": "The Voleon Group",
+      "title": "Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6a2703fa7d827633afff8006",
+      "location": "Berkeley, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-17T19:46:28.670457+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "d9a2c028d5cc1c52",
+      "company": "Robinhood",
+      "title": "Data Scientist Product, Corporate Strategy",
+      "url": "https://jobright.ai/jobs/info/6b231e65665b591caac40365",
+      "location": "Menlo Park, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-17T19:46:28.670457+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {
@@ -281,6 +324,31 @@
       "confidence": "Limited details"
     },
     {
+      "id": "5ba6b374f90d4982",
+      "company": "Stripe",
+      "title": "Finance & Strategy Analyst Rotational Program",
+      "url": "https://jobs.a16z.com/jobs/stripe/8325189--finance-strategy-analyst-rotational-program",
+      "location": "Stripe Finance & Strategy Analyst Rotational Program San Francisco · Posted 2 hours ago Fintech · Series I · 5,000–10,000 employees Apply Interested",
+      "source": "a16z Portfolio",
+      "description": "",
+      "posted_at": null,
+      "first_seen": "2026-12-17T19:46:28.670457+00:00",
+      "score": 47,
+      "skills": [
+        "Finance"
+      ],
+      "reasons": [
+        "Bay Area location",
+        "Finance analytics and reconciliation"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "08ebb021ae76de4c",
       "company": "OpenAI",
       "title": "GTM Strategy & Operations – Specialist Ops Manager",
@@ -305,6 +373,50 @@
       ],
       "years_required": null,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "7e90d2112f3b4510",
+      "company": "Opensity Solutions",
+      "title": "IG Data Support Analyst",
+      "url": "https://jobright.ai/jobs/info/6b24133e155d4348d2e2be92",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-17T19:46:28.670457+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "a75a4a2d96e30079",
+      "company": "Axtria - Ingenious Insights",
+      "title": "Campus 2027: Decision Intelligence (DI) Analyst",
+      "url": "https://jobright.ai/jobs/info/6acf74da2cc4e9d17e90873a",
+      "location": "Berkeley Heights, NJ, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-17T19:46:28.670457+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {

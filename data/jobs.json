@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T19:46:28.670457+00:00",
+  "checked_at": "2026-12-18T19:48:55.631352+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
@@ -111,6 +111,29 @@
       "confidence": "Limited details"
     },
     {
+      "id": "91221f7b98ec4291",
+      "company": "NielsenIQ",
+      "title": "Insights Analyst",
+      "url": "https://jobright.ai/jobs/info/6b24328d4f423626a864d423",
+      "location": "Berkeley Heights, NJ, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-18T19:48:55.631352+00:00",
+      "score": 62,
+      "skills": [],
+      "reasons": [
+        "BI and reporting alignment",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "39b40986861d0c80",
       "company": "Planet",
       "title": "Data Analyst - Cloud Financial Operations",
@@ -144,29 +167,30 @@
       "confidence": "Limited details"
     },
     {
-      "id": "56e4fc63a4182716",
-      "company": "Venmo",
-      "title": "Data Scientist - Payments Risk Management & Data analytics",
-      "url": "https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
+      "id": "f9114e946a7a2087",
+      "company": "Harvey",
+      "title": "Senior/Staff Product Manager, Billing and Insights",
+      "url": "https://jobs.a16z.com/jobs/harvey/bff108ca-2ed3-4893-bec3-eadb2c7ead87--senior-staff-product-manager-billing-and-insights",
+      "location": "Harvey Senior/Staff Product Manager, Billing and Insights $177.7K – $244.3K • Offers Equity · San Francisco, California, USA · Posted 3 hours ago Series H · 1,000–5,000 employees Apply Interested",
+      "source": "a16z Portfolio",
       "description": "",
-      "posted_at": "2026-12-11T00:00:00+00:00",
-      "first_seen": "2026-12-11T07:39:38.719697+00:00",
-      "score": 56,
+      "posted_at": null,
+      "first_seen": "2026-12-18T19:48:55.631352+00:00",
+      "score": 52,
       "skills": [
         "Finance"
       ],
       "reasons": [
-        "Statistics and research background",
+        "BI and reporting alignment",
         "Bay Area location",
         "Finance analytics and reconciliation"
       ],
       "gaps": [
+        "Seniority requirements need verification",
         "Job description not yet verified"
       ],
       "years_required": null,
-      "stretch": false,
+      "stretch": true,
       "confidence": "Limited details"
     },
     {

@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-18T19:48:55.631352+00:00",
+  "checked_at": "2026-12-19T19:08:44.581749+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 8
+      "count": 10
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 1
+      "count": 0
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -101,6 +101,29 @@
       "skills": [],
       "reasons": [
         "Direct analyst-role match",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "0d8ec3abd5145f07",
+      "company": "Levi Strauss & Co.",
+      "title": "Analyst, Marketplace Insights",
+      "url": "https://jobright.ai/jobs/info/6b25af86095adb91852870b1",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T19:08:44.581749+00:00",
+      "score": 62,
+      "skills": [],
+      "reasons": [
+        "BI and reporting alignment",
         "Bay Area location"
       ],
       "gaps": [
@@ -397,6 +420,28 @@
       ],
       "years_required": null,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "510e5ef2892e9294",
+      "company": "Control Risks",
+      "title": "Intelligence Analyst",
+      "url": "https://jobright.ai/jobs/info/6ae0f1fb1f9d9308370a5f61",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen": "2026-12-19T19:08:44.581749+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {

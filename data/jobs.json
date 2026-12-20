@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-19T19:08:44.581749+00:00",
+  "checked_at": "2026-12-20T19:22:31.311838+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 10
+      "count": 13
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -250,6 +250,52 @@
       "confidence": "Limited details"
     },
     {
+      "id": "38e242f11d1ba2e7",
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
+      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-20T00:00:00+00:00",
+      "first_seen": "2026-12-20T19:22:31.311838+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "f33747ec4e40cf8e",
+      "company": "TikTok",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-20T00:00:00+00:00",
+      "first_seen": "2026-12-20T19:22:31.311838+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "ba4cdfcd3d4c93fd",
       "company": "The Voleon Group",
       "title": "Data Scientist",
@@ -420,6 +466,28 @@
       ],
       "years_required": null,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "7710c58fb43dc18e",
+      "company": "TikTok",
+      "title": "GenAI Analyst",
+      "url": "https://jobright.ai/jobs/info/6ae1263bde23f466ec8bcab7",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-20T00:00:00+00:00",
+      "first_seen": "2026-12-20T19:22:31.311838+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {

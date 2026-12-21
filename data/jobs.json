@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-20T19:22:31.311838+00:00",
+  "checked_at": "2026-12-21T22:39:32.923306+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 13
+      "count": 16
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -83,6 +83,33 @@
         "Python workflow automation"
       ],
       "gaps": [],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "7be0a6c1752de873",
+      "company": "Together AI",
+      "title": "GTM Data Analytics Engineer",
+      "url": "https://jobright.ai/jobs/info/6b0cca5035efce80a22a4d86",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen": "2026-12-21T22:39:32.923306+00:00",
+      "score": 69,
+      "skills": [
+        "GTM"
+      ],
+      "reasons": [
+        "Analytics engineering target",
+        "Bay Area location",
+        "Sales Ops / GTM partnership"
+      ],
+      "gaps": [
+        "Engineering tooling needs verification",
+        "Job description not yet verified"
+      ],
       "years_required": null,
       "stretch": false,
       "confidence": "Limited details"
@@ -250,6 +277,52 @@
       "confidence": "Limited details"
     },
     {
+      "id": "2a5b8d868aca1a4c",
+      "company": "TikTok",
+      "title": "Data Scientist- Tiktok Ads",
+      "url": "https://jobright.ai/jobs/info/67b96295857a6871a9c387c9",
+      "location": "San Jose",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen": "2026-12-21T22:39:32.923306+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "16eb3c3e38843b4d",
+      "company": "TikTok",
+      "title": "Data Scientist - TikTok Ads",
+      "url": "https://jobright.ai/jobs/info/67bc15eca7ad12fb47eae32a",
+      "location": "San Jose",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen": "2026-12-21T22:39:32.923306+00:00",
+      "score": 51,
+      "skills": [],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "38e242f11d1ba2e7",
       "company": "TikTok",
       "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
@@ -328,29 +401,6 @@
       "description": "",
       "posted_at": "2026-12-16T00:00:00+00:00",
       "first_seen": "2026-12-17T19:46:28.670457+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "ac509a4f170d0be9",
-      "company": "PayPal",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6b0f59fc1878ab7c820351a7",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-14T00:00:00+00:00",
-      "first_seen": "2026-12-15T12:03:17.867747+00:00",
       "score": 51,
       "skills": [],
       "reasons": [
@@ -466,6 +516,28 @@
       ],
       "years_required": null,
       "stretch": true,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "63426a0137ac898c",
+      "company": "Knightscope",
+      "title": "Mission Intelligence Analyst",
+      "url": "https://jobright.ai/jobs/info/6b290296095adb918528ee33",
+      "location": "Sunnyvale, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-21T22:39:32.923306+00:00",
+      "score": 42,
+      "skills": [],
+      "reasons": [
+        "Bay Area location"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
       "confidence": "Limited details"
     },
     {

@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-21T22:39:32.923306+00:00",
+  "checked_at": "2026-12-22T20:52:56.775294+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 16
+      "count": 14
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 0
+      "count": 1
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -376,7 +376,7 @@
       "location": "Berkeley, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-12-17T00:00:00+00:00",
+      "posted_at": "2026-12-22T00:00:00+00:00",
       "first_seen": "2026-12-17T19:46:28.670457+00:00",
       "score": 51,
       "skills": [],
@@ -401,29 +401,6 @@
       "description": "",
       "posted_at": "2026-12-16T00:00:00+00:00",
       "first_seen": "2026-12-17T19:46:28.670457+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "f6426ce558f15702",
-      "company": "PayPal",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6aea7ccc897466e69e31f4fe",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-14T00:00:00+00:00",
-      "first_seen": "2026-12-15T12:03:17.867747+00:00",
       "score": 51,
       "skills": [],
       "reasons": [
@@ -563,28 +540,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "510e5ef2892e9294",
-      "company": "Control Risks",
-      "title": "Intelligence Analyst",
-      "url": "https://jobright.ai/jobs/info/6ae0f1fb1f9d9308370a5f61",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-18T00:00:00+00:00",
-      "first_seen": "2026-12-19T19:08:44.581749+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "7e90d2112f3b4510",
       "company": "Opensity Solutions",
       "title": "IG Data Support Analyst",
@@ -692,6 +647,32 @@
       ],
       "years_required": null,
       "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "36af5005253a71c2",
+      "company": "Shield AI",
+      "title": "Lead FP&A Analyst",
+      "url": "https://jobs.a16z.com/jobs/shield-ai",
+      "location": "Shield AI Lead FP&A Analyst $135K – $200K • Offers Equity • Offers Bonus · San Mateo, CA, US, San Francisco, California, United States · Posted 2 hours ago American Dynamism, Enterprise · Series H · 1,000–5,000 employees Apply Interested",
+      "source": "a16z Portfolio",
+      "description": "",
+      "posted_at": null,
+      "first_seen": "2026-12-22T20:52:56.775294+00:00",
+      "score": 32,
+      "skills": [
+        "Finance"
+      ],
+      "reasons": [
+        "Bay Area location",
+        "Finance analytics and reconciliation"
+      ],
+      "gaps": [
+        "Seniority requirements need verification",
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": true,
       "confidence": "Limited details"
     }
   ],

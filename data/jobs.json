@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-23T20:44:58.933644+00:00",
+  "checked_at": "2026-12-24T20:41:53.247856+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 16
+      "count": 11
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -115,29 +115,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "b33782acf2cd88ce",
-      "company": "UCSF Health",
-      "title": "Research Data Analyst",
-      "url": "https://jobright.ai/jobs/info/6b2419fc4f423626a864c651",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-17T00:00:00+00:00",
-      "first_seen": "2026-12-17T19:46:28.670457+00:00",
-      "score": 66,
-      "skills": [],
-      "reasons": [
-        "Direct analyst-role match",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "0d8ec3abd5145f07",
       "company": "Levi Strauss & Co.",
       "title": "Analyst, Marketplace Insights",
@@ -147,29 +124,6 @@
       "description": "",
       "posted_at": "2026-12-18T00:00:00+00:00",
       "first_seen": "2026-12-19T19:08:44.581749+00:00",
-      "score": 62,
-      "skills": [],
-      "reasons": [
-        "BI and reporting alignment",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "91221f7b98ec4291",
-      "company": "NielsenIQ",
-      "title": "Insights Analyst",
-      "url": "https://jobright.ai/jobs/info/6b24328d4f423626a864d423",
-      "location": "Berkeley Heights, NJ, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-17T00:00:00+00:00",
-      "first_seen": "2026-12-18T19:48:55.631352+00:00",
       "score": 62,
       "skills": [],
       "reasons": [
@@ -369,14 +323,14 @@
       "confidence": "Limited details"
     },
     {
-      "id": "38e242f11d1ba2e7",
+      "id": "f33747ec4e40cf8e",
       "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
-      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
+      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
       "location": "San Jose, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-12-23T00:00:00+00:00",
+      "posted_at": "2026-12-24T00:00:00+00:00",
       "first_seen": "2026-12-20T19:22:31.311838+00:00",
       "score": 51,
       "skills": [],
@@ -392,14 +346,14 @@
       "confidence": "Limited details"
     },
     {
-      "id": "f33747ec4e40cf8e",
+      "id": "38e242f11d1ba2e7",
       "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
+      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
+      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
       "location": "San Jose, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-12-20T00:00:00+00:00",
+      "posted_at": "2026-12-23T00:00:00+00:00",
       "first_seen": "2026-12-20T19:22:31.311838+00:00",
       "score": 51,
       "skills": [],
@@ -541,28 +495,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "63426a0137ac898c",
-      "company": "Knightscope",
-      "title": "Mission Intelligence Analyst",
-      "url": "https://jobright.ai/jobs/info/6b290296095adb918528ee33",
-      "location": "Sunnyvale, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-17T00:00:00+00:00",
-      "first_seen": "2026-12-21T22:39:32.923306+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "7710c58fb43dc18e",
       "company": "TikTok",
       "title": "GenAI Analyst",
@@ -572,50 +504,6 @@
       "description": "",
       "posted_at": "2026-12-20T00:00:00+00:00",
       "first_seen": "2026-12-20T19:22:31.311838+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "7e90d2112f3b4510",
-      "company": "Opensity Solutions",
-      "title": "IG Data Support Analyst",
-      "url": "https://jobright.ai/jobs/info/6b24133e155d4348d2e2be92",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-17T00:00:00+00:00",
-      "first_seen": "2026-12-17T19:46:28.670457+00:00",
-      "score": 42,
-      "skills": [],
-      "reasons": [
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "a75a4a2d96e30079",
-      "company": "Axtria - Ingenious Insights",
-      "title": "Campus 2027: Decision Intelligence (DI) Analyst",
-      "url": "https://jobright.ai/jobs/info/6acf74da2cc4e9d17e90873a",
-      "location": "Berkeley Heights, NJ, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-17T00:00:00+00:00",
-      "first_seen": "2026-12-17T19:46:28.670457+00:00",
       "score": 42,
       "skills": [],
       "reasons": [

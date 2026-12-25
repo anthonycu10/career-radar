@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-24T20:41:53.247856+00:00",
+  "checked_at": "2026-12-25T20:36:16.523368+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 11
+      "count": 10
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -108,29 +108,6 @@
       ],
       "gaps": [
         "Engineering tooling needs verification",
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "0d8ec3abd5145f07",
-      "company": "Levi Strauss & Co.",
-      "title": "Analyst, Marketplace Insights",
-      "url": "https://jobright.ai/jobs/info/6b25af86095adb91852870b1",
-      "location": "San Francisco, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-18T00:00:00+00:00",
-      "first_seen": "2026-12-19T19:08:44.581749+00:00",
-      "score": 62,
-      "skills": [],
-      "reasons": [
-        "BI and reporting alignment",
-        "Bay Area location"
-      ],
-      "gaps": [
         "Job description not yet verified"
       ],
       "years_required": null,
@@ -376,7 +353,7 @@
       "location": "Berkeley, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-12-22T00:00:00+00:00",
+      "posted_at": "2026-12-25T00:00:00+00:00",
       "first_seen": "2026-12-17T19:46:28.670457+00:00",
       "score": 51,
       "skills": [],

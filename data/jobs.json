@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-29T00:13:16.420711+00:00",
+  "checked_at": "2026-12-29T21:51:23.534862+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -212,29 +212,6 @@
       "source": "Jobright GitHub",
       "description": "",
       "posted_at": "2026-12-23T00:00:00+00:00",
-      "first_seen": "2026-12-23T20:44:58.933644+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "f6426ce558f15702",
-      "company": "PayPal",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6aea7ccc897466e69e31f4fe",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-22T00:00:00+00:00",
       "first_seen": "2026-12-23T20:44:58.933644+00:00",
       "score": 51,
       "skills": [],

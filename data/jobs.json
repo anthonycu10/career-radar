@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-29T21:51:23.534862+00:00",
+  "checked_at": "2026-12-30T23:55:31.884389+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     "a16z Portfolio": {
       "status": "partial",
@@ -204,29 +204,6 @@
       "confidence": "Limited details"
     },
     {
-      "id": "a362849b4d2c19d4",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (Multimedia) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6a7d6bb283621355407ae12e",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-23T00:00:00+00:00",
-      "first_seen": "2026-12-23T20:44:58.933644+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
       "id": "f33747ec4e40cf8e",
       "company": "TikTok",
       "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
@@ -235,29 +212,6 @@
       "source": "Jobright GitHub",
       "description": "",
       "posted_at": "2026-12-24T00:00:00+00:00",
-      "first_seen": "2026-12-20T19:22:31.311838+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "38e242f11d1ba2e7",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start (PhD)",
-      "url": "https://jobright.ai/jobs/info/6b0e4e42bfbd3c7230fb19ef",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-23T00:00:00+00:00",
       "first_seen": "2026-12-20T19:22:31.311838+00:00",
       "score": 51,
       "skills": [],

@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-30T23:55:31.884389+00:00",
+  "checked_at": "2026-12-31T21:26:21.625051+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 0
+      "count": 1
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -144,6 +144,58 @@
       "confidence": "Limited details"
     },
     {
+      "id": "de5dd1cf04b026d8",
+      "company": "Intercom",
+      "title": "GTM Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6afdc4acf3e7976cc6108720",
+      "location": "San Francisco, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-31T00:00:00+00:00",
+      "first_seen": "2026-12-31T21:26:21.625051+00:00",
+      "score": 56,
+      "skills": [
+        "GTM"
+      ],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location",
+        "Sales Ops / GTM partnership"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "56e4fc63a4182716",
+      "company": "Venmo",
+      "title": "Data Scientist - Payments Risk Management & Data analytics",
+      "url": "https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2026-12-31T00:00:00+00:00",
+      "first_seen": "2026-12-31T21:26:21.625051+00:00",
+      "score": 56,
+      "skills": [
+        "Finance"
+      ],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location",
+        "Finance analytics and reconciliation"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "f9114e946a7a2087",
       "company": "Harvey",
       "title": "Senior/Staff Product Manager, Billing and Insights",
@@ -204,15 +256,15 @@
       "confidence": "Limited details"
     },
     {
-      "id": "f33747ec4e40cf8e",
-      "company": "TikTok",
-      "title": "Data Scientist Graduate (TikTok Product) - 2027 Start",
-      "url": "https://jobright.ai/jobs/info/6afd6377c9f7ca2bdfb2167a",
-      "location": "San Jose, CA, United States",
+      "id": "232068f8965427e2",
+      "company": "Quantifind",
+      "title": "Associate Data Scientist",
+      "url": "https://jobright.ai/jobs/info/6b1a1a1447779124769ad7b2",
+      "location": "Palo Alto, CA, United States",
       "source": "Jobright GitHub",
       "description": "",
-      "posted_at": "2026-12-24T00:00:00+00:00",
-      "first_seen": "2026-12-20T19:22:31.311838+00:00",
+      "posted_at": "2026-12-31T00:00:00+00:00",
+      "first_seen": "2026-12-31T21:26:21.625051+00:00",
       "score": 51,
       "skills": [],
       "reasons": [
@@ -301,6 +353,33 @@
       ],
       "years_required": null,
       "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
+      "id": "a91af9145b48fed6",
+      "company": "Databricks",
+      "title": "Revenue Operations Manager",
+      "url": "https://jobs.a16z.com/jobs/databricks/8980038002--revenue-operations-manager",
+      "location": "Databricks Revenue Operations Manager USD 144,700–199,000 (Zone 1 Pay Range); USD 130,200–179,100 (Zone 2 Pay Range); USD 123,000–169,200 (Zone 3 Pay Range) · Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington · Posted 3 hours ago CLF, Enterprise, Infra · Series J · 5,000–10,000 employees Apply Interested",
+      "source": "a16z Portfolio",
+      "description": "",
+      "posted_at": null,
+      "first_seen": "2026-12-31T21:26:21.625051+00:00",
+      "score": 46,
+      "skills": [
+        "GTM"
+      ],
+      "reasons": [
+        "Finance / Sales Ops analytics experience",
+        "Bay Area location",
+        "Sales Ops / GTM partnership"
+      ],
+      "gaps": [
+        "Seniority requirements need verification",
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": true,
       "confidence": "Limited details"
     },
     {

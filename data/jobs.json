@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-31T21:26:21.625051+00:00",
+  "checked_at": "2027-01-01T21:43:13.129532+00:00",
   "sources": {
     "Jobright GitHub": {
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     "a16z Portfolio": {
       "status": "partial",
       "message": "a16z Getro embedded network ID unavailable; HTML fallback only",
-      "count": 1
+      "count": 0
     },
     "Greenhouse Google": {
       "status": "unavailable",
@@ -144,6 +144,32 @@
       "confidence": "Limited details"
     },
     {
+      "id": "56e4fc63a4182716",
+      "company": "Venmo",
+      "title": "Data Scientist - Payments Risk Management & Data analytics",
+      "url": "https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c",
+      "location": "San Jose, CA, United States",
+      "source": "Jobright GitHub",
+      "description": "",
+      "posted_at": "2027-01-01T00:00:00+00:00",
+      "first_seen": "2026-12-31T21:26:21.625051+00:00",
+      "score": 56,
+      "skills": [
+        "Finance"
+      ],
+      "reasons": [
+        "Statistics and research background",
+        "Bay Area location",
+        "Finance analytics and reconciliation"
+      ],
+      "gaps": [
+        "Job description not yet verified"
+      ],
+      "years_required": null,
+      "stretch": false,
+      "confidence": "Limited details"
+    },
+    {
       "id": "de5dd1cf04b026d8",
       "company": "Intercom",
       "title": "GTM Data Scientist",
@@ -161,32 +187,6 @@
         "Statistics and research background",
         "Bay Area location",
         "Sales Ops / GTM partnership"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "56e4fc63a4182716",
-      "company": "Venmo",
-      "title": "Data Scientist - Payments Risk Management & Data analytics",
-      "url": "https://jobright.ai/jobs/info/6aaa07e828e24cb38513df9c",
-      "location": "San Jose, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-31T00:00:00+00:00",
-      "first_seen": "2026-12-31T21:26:21.625051+00:00",
-      "score": 56,
-      "skills": [
-        "Finance"
-      ],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location",
-        "Finance analytics and reconciliation"
       ],
       "gaps": [
         "Job description not yet verified"
@@ -265,29 +265,6 @@
       "description": "",
       "posted_at": "2026-12-31T00:00:00+00:00",
       "first_seen": "2026-12-31T21:26:21.625051+00:00",
-      "score": 51,
-      "skills": [],
-      "reasons": [
-        "Statistics and research background",
-        "Bay Area location"
-      ],
-      "gaps": [
-        "Job description not yet verified"
-      ],
-      "years_required": null,
-      "stretch": false,
-      "confidence": "Limited details"
-    },
-    {
-      "id": "ba4cdfcd3d4c93fd",
-      "company": "The Voleon Group",
-      "title": "Data Scientist",
-      "url": "https://jobright.ai/jobs/info/6a2703fa7d827633afff8006",
-      "location": "Berkeley, CA, United States",
-      "source": "Jobright GitHub",
-      "description": "",
-      "posted_at": "2026-12-25T00:00:00+00:00",
-      "first_seen": "2026-12-17T19:46:28.670457+00:00",
       "score": 51,
       "skills": [],
       "reasons": [
